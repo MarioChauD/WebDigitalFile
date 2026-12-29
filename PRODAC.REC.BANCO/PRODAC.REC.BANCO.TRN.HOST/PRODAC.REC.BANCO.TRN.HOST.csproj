@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>PRODAC.REC.BANCO.TRN.HOST</AssemblyName>
+    <RootNamespace>PRODAC.REC.BANCO.TRN.HOST</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <ProjectReference Include="..\PRODAC.REC.BANCO.TRN\PRODAC.REC.BANCO.TRN.csproj" />
+    <Content Include="RecaudacionPago.svc" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+</Project>
